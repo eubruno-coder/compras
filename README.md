@@ -1,34 +1,34 @@
 # 🛒 Minha Compra
 
-> Um assistente pessoal de compras, simples, rápido e pensado para uso no celular.
+> Assistente pessoal de compras, desenvolvido com abordagem mobile-first para organizar itens, quantidades e valores de uma compra.
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
-![Versão](https://img.shields.io/badge/versão-V1.0.0-blue)
-![Mobile](https://img.shields.io/badge/mobile--first-16a34a)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)](#status)
+[![Versão](https://img.shields.io/badge/versão-V1.0.0-blue)](#roadmap)
+[![Mobile](https://img.shields.io/badge/mobile--first-16a34a)](#sobre-o-projeto)
+[![License](https://img.shields.io/badge/license-MIT-green)](#licença)
 
-## 📱 Sobre o projeto
+## Sobre o projeto
 
-**Minha Compra** é um projeto pessoal desenvolvido para facilitar a organização das compras do dia a dia.
+**Minha Compra** é uma aplicação web pessoal criada para simplificar a organização das compras do dia a dia.
 
-A proposta é transformar uma lista de compras tradicional em uma experiência simples de usar pelo celular, permitindo adicionar produtos, informar preços e quantidades e acompanhar automaticamente o valor total da compra.
+A proposta é substituir uma lista de compras tradicional por uma interface objetiva, permitindo registrar produtos, preços e quantidades e acompanhar o valor total da compra em tempo real.
 
-O projeto foi pensado desde o início com abordagem **mobile-first**, priorizando telas pequenas, interação por toque e uma interface objetiva.
+O projeto foi pensado com abordagem **mobile-first**, priorizando telas pequenas, interação por toque e baixa complexidade operacional.
 
-## ✨ Funcionalidades
+## Funcionalidades atuais
 
 - 🔎 Pesquisa de produtos
 - ➕ Adição rápida de produtos
 - 💰 Cadastro de preço unitário
 - 🔢 Controle de quantidade
-- 🧮 Cálculo automático do total por produto
-- 💵 Cálculo automático do total da compra
+- 🧮 Cálculo automático por produto
+- 💵 Total automático da compra
 - 🗑️ Remoção de produtos
-- 💾 Persistência local da lista com `localStorage`
-- 📱 Interface otimizada para smartphones
-- 🌐 Funcionamento direto pelo navegador
+- 💾 Persistência local com `localStorage`
+- 📱 Interface responsiva
+- 🌐 Execução diretamente no navegador
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3
@@ -36,26 +36,9 @@ O projeto foi pensado desde o início com abordagem **mobile-first**, priorizand
 - LocalStorage
 - GitHub Pages
 
-O projeto não depende atualmente de backend, banco de dados ou serviços externos.
+A V1 não depende de backend, banco de dados ou API externa.
 
-## 🚀 Como usar
-
-### Localmente
-
-1. Clone o repositório:
-
-```bash
-git clone https://github.com/eubruno-coder/compras.git
-```
-
-2. Abra a pasta do projeto.
-3. Abra o arquivo `index.html` no navegador do celular ou computador.
-
-### Online
-
-O projeto pode ser publicado utilizando o **GitHub Pages**, permitindo acessar a aplicação diretamente pelo navegador do celular.
-
-## 📂 Estrutura atual
+## Arquitetura atual
 
 ```text
 compras/
@@ -63,9 +46,40 @@ compras/
 └── README.md
 ```
 
-A estrutura é propositalmente simples nesta primeira versão. Conforme novas funcionalidades forem incorporadas, os arquivos poderão ser separados em módulos de HTML, CSS, JavaScript e assets.
+A estrutura reduzida é intencional na V1. A aplicação poderá ser modularizada conforme o crescimento das funcionalidades.
 
-## 🗺️ Roadmap
+## Modelo de funcionamento
+
+```text
+Usuário
+   │
+   ▼
+Interface de compras
+   │
+   ├── Produto
+   ├── Preço
+   └── Quantidade
+   │
+   ▼
+Cálculo do total
+   │
+   ▼
+localStorage
+```
+
+## Como usar
+
+### Localmente
+
+1. Clone o repositório.
+2. Abra a pasta do projeto.
+3. Execute o `index.html` no navegador.
+
+### Publicação
+
+O projeto pode ser disponibilizado pelo GitHub Pages, permitindo acesso pelo navegador de computadores e smartphones.
+
+## Roadmap
 
 ### V1 — Lista básica
 
@@ -79,23 +93,23 @@ A estrutura é propositalmente simples nesta primeira versão. Conforme novas fu
 
 ### V2 — Catálogo inteligente
 
-- [ ] Catálogo de produtos básicos
+- [ ] Catálogo de produtos
 - [ ] Pesquisa com sugestões
-- [ ] Categorias de produtos
+- [ ] Categorias
 - [ ] Ícones por categoria
-- [ ] Preenchimento rápido de produtos
+- [ ] Preenchimento rápido
 
 ### V3 — Controle de compras
 
-- [ ] Marcar produto como comprado
+- [ ] Marcar itens como comprados
 - [ ] Orçamento da compra
 - [ ] Indicador de orçamento utilizado
-- [ ] Valor restante disponível
+- [ ] Valor restante
 - [ ] Separação entre itens comprados e pendentes
 
 ### V4 — Histórico
 
-- [ ] Salvar compras finalizadas
+- [ ] Compras finalizadas
 - [ ] Histórico por data
 - [ ] Comparação de valores
 - [ ] Evolução dos gastos
@@ -103,39 +117,38 @@ A estrutura é propositalmente simples nesta primeira versão. Conforme novas fu
 ### V5 — Recursos avançados
 
 - [ ] Comparação de preços
-- [ ] Múltiplos supermercados
-- [ ] Exportação da lista
-- [ ] Compartilhamento da lista
-- [ ] PWA / instalação como aplicativo
+- [ ] Múltiplos estabelecimentos
+- [ ] Exportação
+- [ ] Compartilhamento
+- [ ] PWA
 
-## 🎯 Objetivo do projeto
+## Privacidade
 
-O objetivo é desenvolver uma ferramenta pessoal, leve e gratuita para planejamento e acompanhamento das compras, mantendo a experiência simples e sem dependência de serviços pagos.
+Na versão atual, os dados são armazenados localmente no navegador por meio do `localStorage`.
 
-## 🔐 Privacidade
+Não há cadastro de usuário, servidor próprio ou envio da lista para uma API externa na V1.
 
-Na versão atual, os dados da lista são armazenados localmente no navegador por meio do `localStorage`.
+Caso sejam adicionados recursos de conta, sincronização ou armazenamento remoto, deverão ser definidos controles específicos de segurança e privacidade.
 
-Não há, neste momento, cadastro de usuário, servidor próprio ou envio dos dados da lista para uma API externa.
+## Status
 
-## 📌 Status
+🚧 **V1.0.0 — Em desenvolvimento**
 
-🚧 **Em desenvolvimento — V1**
+A base funcional está implementada e preparada para evoluções incrementais.
 
-O projeto está em evolução e novas funcionalidades serão adicionadas gradualmente conforme a necessidade de uso.
+## Licença
 
-## 👤 Autor
+Este projeto está licenciado sob a **MIT License**, conforme os termos definidos no arquivo `LICENSE` do repositório.
+
+## Autor
 
 Desenvolvido por **Bruno Silva**.
 
-GitHub: [@eubruno-coder](https://github.com/eubruno-coder)
-
-## 📄 Licença
-
-Este projeto está licenciado sob a **MIT License**. Consulte o arquivo `LICENSE` para os termos completos.
+GitHub: `eubruno-coder`
 
 ---
 
-<p align="center">
-  🛒 <strong>Minha Compra</strong> · simples, pessoal e mobile-first.
-</p>
+**Projeto:** Minha Compra  
+**Categoria:** Aplicação web / produtividade pessoal  
+**Versão atual:** V1.0.0  
+**Status:** Em desenvolvimento contínuo
