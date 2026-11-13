@@ -7,6 +7,8 @@
 [![Mobile](https://img.shields.io/badge/mobile--first-16a34a)](#sobre-o-projeto)
 [![License](https://img.shields.io/badge/license-MIT-green)](#licença)
 
+---
+
 ## Sobre o projeto
 
 **Minha Compra** é uma aplicação web pessoal criada para simplificar a organização das compras do dia a dia.
