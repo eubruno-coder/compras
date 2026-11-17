@@ -68,7 +68,11 @@ Não há backend, banco de dados remoto ou sincronização entre dispositivos na
 
 ```text
 compras/
-├── index.html          # Interface, estilos e lógica da aplicação
+├── index.html          # Estrutura da aplicação
+├── css/
+│   └── style.css       # Estilos e responsividade
+├── js/
+│   └── app.js          # Estado, eventos, cálculos e persistência
 ├── manifest.json       # Metadados para instalação como PWA
 ├── sw.js               # Cache da aplicação e suporte offline inicial
 ├── icons/
@@ -77,7 +81,21 @@ compras/
 └── README.md
 ```
 
-A V1 mantém HTML, CSS e JavaScript no mesmo arquivo para reduzir a complexidade de implantação. A separação em módulos pode ser considerada quando houver crescimento funcional que justifique a mudança.
+A interface, os estilos e a lógica foram separados em arquivos próprios. Essa organização facilita manutenção e revisão sem introduzir frameworks ou dependências de build.
+
+## Validação manual após a modularização
+
+Após a separação dos arquivos, validar no navegador:
+
+1. Carregamento do CSS e do JavaScript sem erros no console.
+2. Adição de produtos do catálogo e produtos personalizados.
+3. Ajuste de quantidade, marcação como comprado e remoção.
+4. Cálculo de subtotal e total após cada alteração.
+5. Persistência após atualizar a página.
+6. Pesquisa e estado vazio da lista.
+7. Registro do Service Worker e carregamento após uma visita inicial online.
+
+A aplicação não possui suíte de testes automatizados nesta versão.
 
 ## Persistência e funcionamento offline
 
