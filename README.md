@@ -9,6 +9,24 @@
 
 ---
 
+## Navegação
+
+- [Objetivo](#objetivo)
+- [Funcionalidades implementadas](#funcionalidades-implementadas)
+- [Experiência de uso](#experiencia-de-uso)
+- [Tecnologias](#tecnologias)
+- [Arquitetura atual](#arquitetura-atual)
+- [Validação manual após a modularização](#validacao-manual-apos-a-modularizacao)
+- [Persistência e funcionamento offline](#persistencia-e-funcionamento-offline)
+- [Instalação e uso](#instalacao-e-uso)
+- [Privacidade](#privacidade)
+- [Limitações conhecidas](#limitacoes-conhecidas)
+- [Roadmap](#roadmap)
+- [Status](#status)
+- [Licença](#licenca)
+
+---
+
 ## Objetivo
 
 O **Minha Compra** é um assistente pessoal para organizar itens de uma compra diretamente no navegador. A aplicação substitui anotações dispersas por uma lista interativa com preço unitário, quantidade, subtotal e total geral.
