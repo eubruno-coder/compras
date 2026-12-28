@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="MINHA COMPRA — SMART SHOPPING LIST" width="100%"></p>
+
 # 🛒 Minha Compra
 
 > Aplicação web mobile-first para organizar uma lista de compras, acompanhar quantidades e calcular valores em tempo real.
@@ -25,7 +27,28 @@
 - [Status](#status)
 - [Licença](#licenca)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Modelo de funcionamento
+
+A lista e os valores são processados no navegador. A persistência é local ao dispositivo; não existe conta, sincronização em nuvem ou backup remoto nesta versão.
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart TD
+  USER["Pessoa usuária"] --> UI["Interface mobile-first"]
+  UI --> APP["JavaScript · estado e cálculos"]
+  APP --> TOTAL["Subtotal por item e total"]
+  APP <--> STORE["localStorage"]
+  SW["Service Worker"] -. cache do app .-> UI
+```
+
+---
+
 
 ## Objetivo
 
